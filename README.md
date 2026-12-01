@@ -48,15 +48,14 @@ Key dashboard components:
 
 ### Dashboard Preview
 
-![Customer Sales Analysis Dashboard](images/dashboard-overview.png)
-
+![Customer Sales Analysis Dashboard](./Images/dashboard-overview.png)
 ## Project Structure
 
 - `Data/` – Raw and processed datasets.
 - `notebook/` – Python notebook for data cleaning and preparation.
 - `scripts/` – SQL queries used for analysis.
 - `powerbi/` – Power BI dashboard file.
-- `images/` – Dashboard screenshots.
+- `Images/` – Dashboard screenshots.
 
 ## How to Explore
 
